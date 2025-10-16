@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Meta Warzone — Armas de MirosDevora</title>
+  <meta name="description" content="Página de loadouts de Warzone — Muestra armas, TTK, y accesorios 5/8." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">MD</div>
+        <div>
+          <h1 id="title">Meta Warzone — Armamento de MirosDevora</h1>
+          <div class="subtitle" id="subtitle">Loadouts optimizados • Móvil y PC • 5/8 accesorios</div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <input class="search" id="search" placeholder="Buscar arma..." />
+        <select id="lang">
+          <option value="es">Español (LATAM)</option>
+          <option value="en">English</option>
+        </select>
+        <button class="btn" id="toggleVariants">5 accesorios</button>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section>
+        <div class="topbar">
+          <div class="count" id="countLabel">Mostrando <span id="count">0</span> armas</div>
+          <div class="sort">Orden:
+            <select id="sort">
+              <option value="pop">Popular</option>
+              <option value="alpha">A-Z</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="weapons fade" id="weaponsList"></div>
+      </section>
+
+      <aside class="controls-card">
+        <div class="creator">
+          <img src="assets/images/placeholder.png" alt="MirosDevora" />
+          <div>
+            <div class="creator-name" id="creatorName">MirosDevora</div>
+            <div class="creator-role" id="creatorRole">Creador · Loadouts populares de Warzone</div>
+            <div class="socials" id="socials">
+              <a class="soc" id="linkTik" href="https://www.tiktok.com/@mirosdevora" target="_blank">TikTok</a>
+              <a class="soc" id="linkYt" href="https://www.youtube.com/@MirosDevora" target="_blank">YouTube</a>
+              <a class="soc" id="linkIg" href="https://www.instagram.com/miroosdevora" target="_blank">Instagram</a>
+              <a class="soc" id="linkTwitch" href="https://www.twitch.tv/mirosdevora" target="_blank">Twitch</a>
+            </div>
+          </div>
+        </div>
+
+        <hr class="divider">
+
+        <div class="options">
+          <div class="label" id="optionsLabel">Opciones</div>
+          <div class="toggle">
+            <button class="muted-btn" id="copyAll">Copiar loadout</button>
+            <button class="muted-btn" id="shareBtn">Compartir</button>
+          </div>
+          <div class="tip" id="tipText">Tip: Haz click en un arma para ver su TTK.</div>
+        </div>
+      </aside>
+    </main>
+
+    <div class="modal" id="modal">
+      <div class="modal-card" id="modalCard">
+        <div id="modalContent"></div>
+        <div class="modal-actions">
+          <button class="muted-btn" id="closeModal">Cerrar</button>
+          <button class="btn" id="applyLoadout">Usar loadout</button>
+        </div>
+      </div>
+    </div>
+
+    <footer id="footer">Creado por @DericKesv — Basado en los loadouts de MirosDevora.</footer>
+  </div>
+
+  <script src="js/weapons.js"></script>
+  <script src="js/weapons8.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
